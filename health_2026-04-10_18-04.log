@@ -1,0 +1,1204 @@
+===== Health Check @ 2026-04-21 12:16:32 =====
+
+--- show version brief ---
+
+Tue Apr 21 12:16:32.807 UTC
+Cisco IOS XR Software, Version 25.3.1 LNT
+Copyright (c) 2013-2025 by Cisco Systems, Inc.
+
+Build Information:
+ Built By     : cisco
+ Built On     : Wed Sep 10 14:59:44 UTC 2025
+ Build Host   : iox-lnx-034
+ Workspace    : /auto/srcarchive12/prod/25.3.1/xrd-control-plane/ws/
+ Version      : 25.3.1
+ Label        : 25.3.1
+
+cisco XRd Control Plane
+cisco XRd-CP-C-01 processor with 24GB of memory
+xr-router-01 uptime is 5 hours, 19 minutes
+XRd Control Plane Container
+
+
+--- show platform ---
+
+Tue Apr 21 12:16:33.702 UTC
+Node              Type                     State                    Config state
+--------------------------------------------------------------------------------
+0/RP0/CPU0        XRd-CP-C-01(Active)      IOS XR RUN               NSHUT
+
+--- show processes cpu | inc CPU ---
+
+Tue Apr 21 12:16:34.642 UTC
+
+--- show memory summary ---
+
+Tue Apr 21 12:16:35.554 UTC
+
+node:      node0_RP0_CPU0
+------------------------------------------------------------------
+
+ Physical Memory: 24027M total (15840M available)
+ Application Memory : 24027M (15840M available)
+ Image: 4M (bootram: 0M)
+ Reserved: 0M, IOMem: 0M, flashfsys: 0M
+ Total shared window: 445.162M
+ Shared memory: 12013M total (11212M available)
+
+
+--- show interfaces brief ---
+
+Tue Apr 21 12:16:36.730 UTC
+
+               Intf       Intf        LineP              Encap  MTU        BW
+               Name       State       State               Type (byte)    (Kbps)
+--------------------------------------------------------------------------------
+                Lo0          up          up           Loopback  1500          0
+                Nu0          up          up               Null  1500          0
+     Mg0/RP0/CPU0/0          up          up               ARPA  1514    1000000
+          Gi0/0/0/0          up          up               ARPA  1514    1000000
+          Gi0/0/0/1          up          up               ARPA  1514    1000000
+
+
+--- show ip interface brief ---
+
+Tue Apr 21 12:16:37.668 UTC
+
+Interface                      IP-Address      Status          Protocol Vrf-Name
+Loopback0                      1.1.1.1         Up              Up       default 
+MgmtEth0/RP0/CPU0/0            10.10.20.101    Up              Up       default 
+GigabitEthernet0/0/0/0         10.1.2.1        Up              Up       default 
+GigabitEthernet0/0/0/1         10.1.3.1        Up              Up       default 
+
+--- show ip route summary ---
+
+Tue Apr 21 12:16:38.642 UTC
+Route Source                     Routes     Backup     Deleted     Memory(bytes)
+connected                        3          1          0           800          
+local                            4          0          0           800          
+application fib_mgr              0          0          0           0            
+ospf 1                           3          0          0           640          
+dagr                             0          0          0           0            
+bgp 1                            0          0          0           0            
+static                           1          0          0           200          
+Total                            11         1          0           2440         
+
+
+===== Health Check @ 2026-04-21 12:17:08 =====
+
+--- show version brief ---
+
+Tue Apr 21 12:17:09.669 UTC
+Cisco IOS XR Software, Version 25.3.1 LNT
+Copyright (c) 2013-2025 by Cisco Systems, Inc.
+
+Build Information:
+ Built By     : cisco
+ Built On     : Wed Sep 10 14:59:44 UTC 2025
+ Build Host   : iox-lnx-034
+ Workspace    : /auto/srcarchive12/prod/25.3.1/xrd-control-plane/ws/
+ Version      : 25.3.1
+ Label        : 25.3.1
+
+cisco XRd Control Plane
+cisco XRd-CP-C-01 processor with 24GB of memory
+xr-router-01 uptime is 5 hours, 20 minutes
+XRd Control Plane Container
+
+
+--- show platform ---
+
+Tue Apr 21 12:17:11.270 UTC
+Node              Type                     State                    Config state
+--------------------------------------------------------------------------------
+0/RP0/CPU0        XRd-CP-C-01(Active)      IOS XR RUN               NSHUT
+
+--- show processes cpu | inc CPU ---
+
+Tue Apr 21 12:17:12.191 UTC
+
+--- show memory summary ---
+
+Tue Apr 21 12:17:13.107 UTC
+
+node:      node0_RP0_CPU0
+------------------------------------------------------------------
+
+ Physical Memory: 24027M total (15835M available)
+ Application Memory : 24027M (15835M available)
+ Image: 4M (bootram: 0M)
+ Reserved: 0M, IOMem: 0M, flashfsys: 0M
+ Total shared window: 445.162M
+ Shared memory: 12013M total (11212M available)
+
+
+--- show interfaces brief ---
+
+Tue Apr 21 12:17:14.255 UTC
+
+               Intf       Intf        LineP              Encap  MTU        BW
+               Name       State       State               Type (byte)    (Kbps)
+--------------------------------------------------------------------------------
+                Lo0          up          up           Loopback  1500          0
+                Nu0          up          up               Null  1500          0
+     Mg0/RP0/CPU0/0          up          up               ARPA  1514    1000000
+          Gi0/0/0/0          up          up               ARPA  1514    1000000
+          Gi0/0/0/1          up          up               ARPA  1514    1000000
+
+
+--- show ip interface brief ---
+
+Tue Apr 21 12:17:15.145 UTC
+
+Interface                      IP-Address      Status          Protocol Vrf-Name
+Loopback0                      1.1.1.1         Up              Up       default 
+MgmtEth0/RP0/CPU0/0            10.10.20.101    Up              Up       default 
+GigabitEthernet0/0/0/0         10.1.2.1        Up              Up       default 
+GigabitEthernet0/0/0/1         10.1.3.1        Up              Up       default 
+
+--- show ip route summary ---
+
+Tue Apr 21 12:17:16.122 UTC
+Route Source                     Routes     Backup     Deleted     Memory(bytes)
+connected                        3          1          0           800          
+local                            4          0          0           800          
+application fib_mgr              0          0          0           0            
+ospf 1                           3          0          0           640          
+dagr                             0          0          0           0            
+bgp 1                            0          0          0           0            
+static                           1          0          0           200          
+Total                            11         1          0           2440         
+
+
+===== Health Check @ 2026-04-21 12:17:46 =====
+
+--- show version brief ---
+
+Tue Apr 21 12:17:47.213 UTC
+Cisco IOS XR Software, Version 25.3.1 LNT
+Copyright (c) 2013-2025 by Cisco Systems, Inc.
+
+Build Information:
+ Built By     : cisco
+ Built On     : Wed Sep 10 14:59:44 UTC 2025
+ Build Host   : iox-lnx-034
+ Workspace    : /auto/srcarchive12/prod/25.3.1/xrd-control-plane/ws/
+ Version      : 25.3.1
+ Label        : 25.3.1
+
+cisco XRd Control Plane
+cisco XRd-CP-C-01 processor with 24GB of memory
+xr-router-01 uptime is 5 hours, 21 minutes
+XRd Control Plane Container
+
+
+--- show platform ---
+
+Tue Apr 21 12:17:49.050 UTC
+Node              Type                     State                    Config state
+--------------------------------------------------------------------------------
+0/RP0/CPU0        XRd-CP-C-01(Active)      IOS XR RUN               NSHUT
+
+--- show processes cpu | inc CPU ---
+
+Tue Apr 21 12:17:50.004 UTC
+
+--- show memory summary ---
+
+Tue Apr 21 12:17:51.078 UTC
+
+node:      node0_RP0_CPU0
+------------------------------------------------------------------
+
+ Physical Memory: 24027M total (15831M available)
+ Application Memory : 24027M (15831M available)
+ Image: 4M (bootram: 0M)
+ Reserved: 0M, IOMem: 0M, flashfsys: 0M
+ Total shared window: 445.162M
+ Shared memory: 12013M total (11212M available)
+
+
+--- show interfaces brief ---
+
+Tue Apr 21 12:17:52.711 UTC
+
+               Intf       Intf        LineP              Encap  MTU        BW
+               Name       State       State               Type (byte)    (Kbps)
+--------------------------------------------------------------------------------
+                Lo0          up          up           Loopback  1500          0
+                Nu0          up          up               Null  1500          0
+     Mg0/RP0/CPU0/0          up          up               ARPA  1514    1000000
+          Gi0/0/0/0          up          up               ARPA  1514    1000000
+          Gi0/0/0/1          up          up               ARPA  1514    1000000
+
+
+--- show ip interface brief ---
+
+Tue Apr 21 12:17:55.276 UTC
+
+Interface                      IP-Address      Status          Protocol Vrf-Name
+Loopback0                      1.1.1.1         Up              Up       default 
+MgmtEth0/RP0/CPU0/0            10.10.20.101    Up              Up       default 
+GigabitEthernet0/0/0/0         10.1.2.1        Up              Up       default 
+GigabitEthernet0/0/0/1         10.1.3.1        Up              Up       default 
+
+--- show ip route summary ---
+
+Tue Apr 21 12:17:56.624 UTC
+Route Source                     Routes     Backup     Deleted     Memory(bytes)
+connected                        3          1          0           800          
+local                            4          0          0           800          
+application fib_mgr              0          0          0           0            
+ospf 1                           3          0          0           640          
+dagr                             0          0          0           0            
+bgp 1                            0          0          0           0            
+static                           1          0          0           200          
+Total                            11         1          0           2440         
+
+
+===== Health Check @ 2026-04-21 12:18:26 =====
+
+--- show version brief ---
+
+Tue Apr 21 12:18:27.630 UTC
+Cisco IOS XR Software, Version 25.3.1 LNT
+Copyright (c) 2013-2025 by Cisco Systems, Inc.
+
+Build Information:
+ Built By     : cisco
+ Built On     : Wed Sep 10 14:59:44 UTC 2025
+ Build Host   : iox-lnx-034
+ Workspace    : /auto/srcarchive12/prod/25.3.1/xrd-control-plane/ws/
+ Version      : 25.3.1
+ Label        : 25.3.1
+
+cisco XRd Control Plane
+cisco XRd-CP-C-01 processor with 24GB of memory
+xr-router-01 uptime is 5 hours, 21 minutes
+XRd Control Plane Container
+
+
+--- show platform ---
+
+Tue Apr 21 12:18:29.445 UTC
+Node              Type                     State                    Config state
+--------------------------------------------------------------------------------
+0/RP0/CPU0        XRd-CP-C-01(Active)      IOS XR RUN               NSHUT
+
+--- show processes cpu | inc CPU ---
+
+Tue Apr 21 12:18:30.917 UTC
+
+--- show memory summary ---
+
+Tue Apr 21 12:18:31.818 UTC
+
+node:      node0_RP0_CPU0
+------------------------------------------------------------------
+
+ Physical Memory: 24027M total (15832M available)
+ Application Memory : 24027M (15832M available)
+ Image: 4M (bootram: 0M)
+ Reserved: 0M, IOMem: 0M, flashfsys: 0M
+ Total shared window: 445.162M
+ Shared memory: 12013M total (11212M available)
+
+
+--- show interfaces brief ---
+
+Tue Apr 21 12:18:32.985 UTC
+
+               Intf       Intf        LineP              Encap  MTU        BW
+               Name       State       State               Type (byte)    (Kbps)
+--------------------------------------------------------------------------------
+                Lo0          up          up           Loopback  1500          0
+                Nu0          up          up               Null  1500          0
+     Mg0/RP0/CPU0/0          up          up               ARPA  1514    1000000
+          Gi0/0/0/0          up          up               ARPA  1514    1000000
+          Gi0/0/0/1          up          up               ARPA  1514    1000000
+
+
+--- show ip interface brief ---
+
+Tue Apr 21 12:18:33.927 UTC
+
+Interface                      IP-Address      Status          Protocol Vrf-Name
+Loopback0                      1.1.1.1         Up              Up       default 
+MgmtEth0/RP0/CPU0/0            10.10.20.101    Up              Up       default 
+GigabitEthernet0/0/0/0         10.1.2.1        Up              Up       default 
+GigabitEthernet0/0/0/1         10.1.3.1        Up              Up       default 
+
+--- show ip route summary ---
+
+Tue Apr 21 12:18:35.336 UTC
+Route Source                     Routes     Backup     Deleted     Memory(bytes)
+connected                        3          1          0           800          
+local                            4          0          0           800          
+application fib_mgr              0          0          0           0            
+ospf 1                           3          0          0           640          
+dagr                             0          0          0           0            
+bgp 1                            0          0          0           0            
+static                           1          0          0           200          
+Total                            11         1          0           2440         
+
+
+===== Health Check @ 2026-04-21 12:19:05 =====
+
+--- show version brief ---
+
+Tue Apr 21 12:19:06.409 UTC
+Cisco IOS XR Software, Version 25.3.1 LNT
+Copyright (c) 2013-2025 by Cisco Systems, Inc.
+
+Build Information:
+ Built By     : cisco
+ Built On     : Wed Sep 10 14:59:44 UTC 2025
+ Build Host   : iox-lnx-034
+ Workspace    : /auto/srcarchive12/prod/25.3.1/xrd-control-plane/ws/
+ Version      : 25.3.1
+ Label        : 25.3.1
+
+cisco XRd Control Plane
+cisco XRd-CP-C-01 processor with 24GB of memory
+xr-router-01 uptime is 5 hours, 22 minutes
+XRd Control Plane Container
+
+
+--- show platform ---
+
+Tue Apr 21 12:19:07.302 UTC
+Node              Type                     State                    Config state
+--------------------------------------------------------------------------------
+0/RP0/CPU0        XRd-CP-C-01(Active)      IOS XR RUN               NSHUT
+
+--- show processes cpu | inc CPU ---
+
+Tue Apr 21 12:19:08.228 UTC
+
+--- show memory summary ---
+
+Tue Apr 21 12:19:09.528 UTC
+
+node:      node0_RP0_CPU0
+------------------------------------------------------------------
+
+ Physical Memory: 24027M total (15832M available)
+ Application Memory : 24027M (15832M available)
+ Image: 4M (bootram: 0M)
+ Reserved: 0M, IOMem: 0M, flashfsys: 0M
+ Total shared window: 445.162M
+ Shared memory: 12013M total (11212M available)
+
+
+--- show interfaces brief ---
+
+Tue Apr 21 12:19:10.716 UTC
+
+               Intf       Intf        LineP              Encap  MTU        BW
+               Name       State       State               Type (byte)    (Kbps)
+--------------------------------------------------------------------------------
+                Lo0          up          up           Loopback  1500          0
+                Nu0          up          up               Null  1500          0
+     Mg0/RP0/CPU0/0          up          up               ARPA  1514    1000000
+          Gi0/0/0/0          up          up               ARPA  1514    1000000
+          Gi0/0/0/1          up          up               ARPA  1514    1000000
+
+
+--- show ip interface brief ---
+
+Tue Apr 21 12:19:11.637 UTC
+
+Interface                      IP-Address      Status          Protocol Vrf-Name
+Loopback0                      1.1.1.1         Up              Up       default 
+MgmtEth0/RP0/CPU0/0            10.10.20.101    Up              Up       default 
+GigabitEthernet0/0/0/0         10.1.2.1        Up              Up       default 
+GigabitEthernet0/0/0/1         10.1.3.1        Up              Up       default 
+
+--- show ip route summary ---
+
+Tue Apr 21 12:19:12.575 UTC
+Route Source                     Routes     Backup     Deleted     Memory(bytes)
+connected                        3          1          0           800          
+local                            4          0          0           800          
+application fib_mgr              0          0          0           0            
+ospf 1                           3          0          0           640          
+dagr                             0          0          0           0            
+bgp 1                            0          0          0           0            
+static                           1          0          0           200          
+Total                            11         1          0           2440         
+
+
+===== Health Check @ 2026-04-21 12:19:42 =====
+
+--- show version brief ---
+
+Tue Apr 21 12:19:43.535 UTC
+Cisco IOS XR Software, Version 25.3.1 LNT
+Copyright (c) 2013-2025 by Cisco Systems, Inc.
+
+Build Information:
+ Built By     : cisco
+ Built On     : Wed Sep 10 14:59:44 UTC 2025
+ Build Host   : iox-lnx-034
+ Workspace    : /auto/srcarchive12/prod/25.3.1/xrd-control-plane/ws/
+ Version      : 25.3.1
+ Label        : 25.3.1
+
+cisco XRd Control Plane
+cisco XRd-CP-C-01 processor with 24GB of memory
+xr-router-01 uptime is 5 hours, 23 minutes
+XRd Control Plane Container
+
+
+--- show platform ---
+
+Tue Apr 21 12:19:44.474 UTC
+Node              Type                     State                    Config state
+--------------------------------------------------------------------------------
+0/RP0/CPU0        XRd-CP-C-01(Active)      IOS XR RUN               NSHUT
+
+--- show processes cpu | inc CPU ---
+
+Tue Apr 21 12:19:45.412 UTC
+
+--- show memory summary ---
+
+Tue Apr 21 12:19:46.286 UTC
+
+node:      node0_RP0_CPU0
+------------------------------------------------------------------
+
+ Physical Memory: 24027M total (15830M available)
+ Application Memory : 24027M (15830M available)
+ Image: 4M (bootram: 0M)
+ Reserved: 0M, IOMem: 0M, flashfsys: 0M
+ Total shared window: 445.162M
+ Shared memory: 12013M total (11211M available)
+
+
+--- show interfaces brief ---
+
+Tue Apr 21 12:19:47.519 UTC
+
+               Intf       Intf        LineP              Encap  MTU        BW
+               Name       State       State               Type (byte)    (Kbps)
+--------------------------------------------------------------------------------
+                Lo0          up          up           Loopback  1500          0
+                Nu0          up          up               Null  1500          0
+     Mg0/RP0/CPU0/0          up          up               ARPA  1514    1000000
+          Gi0/0/0/0          up          up               ARPA  1514    1000000
+          Gi0/0/0/1          up          up               ARPA  1514    1000000
+
+
+--- show ip interface brief ---
+
+Tue Apr 21 12:19:48.484 UTC
+
+Interface                      IP-Address      Status          Protocol Vrf-Name
+Loopback0                      1.1.1.1         Up              Up       default 
+MgmtEth0/RP0/CPU0/0            10.10.20.101    Up              Up       default 
+GigabitEthernet0/0/0/0         10.1.2.1        Up              Up       default 
+GigabitEthernet0/0/0/1         10.1.3.1        Up              Up       default 
+
+--- show ip route summary ---
+
+Tue Apr 21 12:19:49.633 UTC
+Route Source                     Routes     Backup     Deleted     Memory(bytes)
+connected                        3          1          0           800          
+local                            4          0          0           800          
+application fib_mgr              0          0          0           0            
+ospf 1                           3          0          0           640          
+dagr                             0          0          0           0            
+bgp 1                            0          0          0           0            
+static                           1          0          0           200          
+Total                            11         1          0           2440         
+
+
+===== Health Check @ 2026-04-21 12:20:19 =====
+
+--- show version brief ---
+
+Tue Apr 21 12:20:20.609 UTC
+Cisco IOS XR Software, Version 25.3.1 LNT
+Copyright (c) 2013-2025 by Cisco Systems, Inc.
+
+Build Information:
+ Built By     : cisco
+ Built On     : Wed Sep 10 14:59:44 UTC 2025
+ Build Host   : iox-lnx-034
+ Workspace    : /auto/srcarchive12/prod/25.3.1/xrd-control-plane/ws/
+ Version      : 25.3.1
+ Label        : 25.3.1
+
+cisco XRd Control Plane
+cisco XRd-CP-C-01 processor with 24GB of memory
+xr-router-01 uptime is 5 hours, 23 minutes
+XRd Control Plane Container
+
+
+--- show platform ---
+
+Tue Apr 21 12:20:21.536 UTC
+Node              Type                     State                    Config state
+--------------------------------------------------------------------------------
+0/RP0/CPU0        XRd-CP-C-01(Active)      IOS XR RUN               NSHUT
+
+--- show processes cpu | inc CPU ---
+
+Tue Apr 21 12:20:22.503 UTC
+
+--- show memory summary ---
+
+Tue Apr 21 12:20:23.445 UTC
+
+node:      node0_RP0_CPU0
+------------------------------------------------------------------
+
+ Physical Memory: 24027M total (15834M available)
+ Application Memory : 24027M (15834M available)
+ Image: 4M (bootram: 0M)
+ Reserved: 0M, IOMem: 0M, flashfsys: 0M
+ Total shared window: 445.162M
+ Shared memory: 12013M total (11211M available)
+
+
+--- show interfaces brief ---
+
+Tue Apr 21 12:20:24.652 UTC
+
+               Intf       Intf        LineP              Encap  MTU        BW
+               Name       State       State               Type (byte)    (Kbps)
+--------------------------------------------------------------------------------
+                Lo0          up          up           Loopback  1500          0
+                Nu0          up          up               Null  1500          0
+     Mg0/RP0/CPU0/0          up          up               ARPA  1514    1000000
+          Gi0/0/0/0          up          up               ARPA  1514    1000000
+          Gi0/0/0/1          up          up               ARPA  1514    1000000
+
+
+--- show ip interface brief ---
+
+Tue Apr 21 12:20:25.593 UTC
+
+Interface                      IP-Address      Status          Protocol Vrf-Name
+Loopback0                      1.1.1.1         Up              Up       default 
+MgmtEth0/RP0/CPU0/0            10.10.20.101    Up              Up       default 
+GigabitEthernet0/0/0/0         10.1.2.1        Up              Up       default 
+GigabitEthernet0/0/0/1         10.1.3.1        Up              Up       default 
+
+--- show ip route summary ---
+
+Tue Apr 21 12:20:26.513 UTC
+Route Source                     Routes     Backup     Deleted     Memory(bytes)
+connected                        3          1          0           800          
+local                            4          0          0           800          
+application fib_mgr              0          0          0           0            
+ospf 1                           3          0          0           640          
+dagr                             0          0          0           0            
+bgp 1                            0          0          0           0            
+static                           1          0          0           200          
+Total                            11         1          0           2440         
+
+
+===== Health Check @ 2026-04-21 12:20:56 =====
+
+--- show version brief ---
+
+Tue Apr 21 12:20:57.564 UTC
+Cisco IOS XR Software, Version 25.3.1 LNT
+Copyright (c) 2013-2025 by Cisco Systems, Inc.
+
+Build Information:
+ Built By     : cisco
+ Built On     : Wed Sep 10 14:59:44 UTC 2025
+ Build Host   : iox-lnx-034
+ Workspace    : /auto/srcarchive12/prod/25.3.1/xrd-control-plane/ws/
+ Version      : 25.3.1
+ Label        : 25.3.1
+
+cisco XRd Control Plane
+cisco XRd-CP-C-01 processor with 24GB of memory
+xr-router-01 uptime is 5 hours, 24 minutes
+XRd Control Plane Container
+
+
+--- show platform ---
+
+Tue Apr 21 12:20:58.490 UTC
+Node              Type                     State                    Config state
+--------------------------------------------------------------------------------
+0/RP0/CPU0        XRd-CP-C-01(Active)      IOS XR RUN               NSHUT
+
+--- show processes cpu | inc CPU ---
+
+Tue Apr 21 12:20:59.393 UTC
+
+--- show memory summary ---
+
+Tue Apr 21 12:21:00.303 UTC
+
+node:      node0_RP0_CPU0
+------------------------------------------------------------------
+
+ Physical Memory: 24027M total (15836M available)
+ Application Memory : 24027M (15836M available)
+ Image: 4M (bootram: 0M)
+ Reserved: 0M, IOMem: 0M, flashfsys: 0M
+ Total shared window: 445.162M
+ Shared memory: 12013M total (11211M available)
+
+
+--- show interfaces brief ---
+
+Tue Apr 21 12:21:01.518 UTC
+
+               Intf       Intf        LineP              Encap  MTU        BW
+               Name       State       State               Type (byte)    (Kbps)
+--------------------------------------------------------------------------------
+                Lo0          up          up           Loopback  1500          0
+                Nu0          up          up               Null  1500          0
+     Mg0/RP0/CPU0/0          up          up               ARPA  1514    1000000
+          Gi0/0/0/0          up          up               ARPA  1514    1000000
+          Gi0/0/0/1          up          up               ARPA  1514    1000000
+
+
+--- show ip interface brief ---
+
+Tue Apr 21 12:21:02.544 UTC
+
+Interface                      IP-Address      Status          Protocol Vrf-Name
+Loopback0                      1.1.1.1         Up              Up       default 
+MgmtEth0/RP0/CPU0/0            10.10.20.101    Up              Up       default 
+GigabitEthernet0/0/0/0         10.1.2.1        Up              Up       default 
+GigabitEthernet0/0/0/1         10.1.3.1        Up              Up       default 
+
+--- show ip route summary ---
+
+Tue Apr 21 12:21:03.502 UTC
+Route Source                     Routes     Backup     Deleted     Memory(bytes)
+connected                        3          1          0           800          
+local                            4          0          0           800          
+application fib_mgr              0          0          0           0            
+ospf 1                           3          0          0           640          
+dagr                             0          0          0           0            
+bgp 1                            0          0          0           0            
+static                           1          0          0           200          
+Total                            11         1          0           2440         
+
+
+===== Health Check @ 2026-04-21 12:21:33 =====
+
+--- show version brief ---
+
+Tue Apr 21 12:21:34.452 UTC
+Cisco IOS XR Software, Version 25.3.1 LNT
+Copyright (c) 2013-2025 by Cisco Systems, Inc.
+
+Build Information:
+ Built By     : cisco
+ Built On     : Wed Sep 10 14:59:44 UTC 2025
+ Build Host   : iox-lnx-034
+ Workspace    : /auto/srcarchive12/prod/25.3.1/xrd-control-plane/ws/
+ Version      : 25.3.1
+ Label        : 25.3.1
+
+cisco XRd Control Plane
+cisco XRd-CP-C-01 processor with 24GB of memory
+xr-router-01 uptime is 5 hours, 24 minutes
+XRd Control Plane Container
+
+
+--- show platform ---
+
+Tue Apr 21 12:21:35.391 UTC
+Node              Type                     State                    Config state
+--------------------------------------------------------------------------------
+0/RP0/CPU0        XRd-CP-C-01(Active)      IOS XR RUN               NSHUT
+
+--- show processes cpu | inc CPU ---
+
+Tue Apr 21 12:21:36.312 UTC
+
+--- show memory summary ---
+
+Tue Apr 21 12:21:37.261 UTC
+
+node:      node0_RP0_CPU0
+------------------------------------------------------------------
+
+ Physical Memory: 24027M total (15838M available)
+ Application Memory : 24027M (15838M available)
+ Image: 4M (bootram: 0M)
+ Reserved: 0M, IOMem: 0M, flashfsys: 0M
+ Total shared window: 445.162M
+ Shared memory: 12013M total (11211M available)
+
+
+--- show interfaces brief ---
+
+Tue Apr 21 12:21:38.387 UTC
+
+               Intf       Intf        LineP              Encap  MTU        BW
+               Name       State       State               Type (byte)    (Kbps)
+--------------------------------------------------------------------------------
+                Lo0          up          up           Loopback  1500          0
+                Nu0          up          up               Null  1500          0
+     Mg0/RP0/CPU0/0          up          up               ARPA  1514    1000000
+          Gi0/0/0/0          up          up               ARPA  1514    1000000
+          Gi0/0/0/1          up          up               ARPA  1514    1000000
+
+
+--- show ip interface brief ---
+
+Tue Apr 21 12:21:39.310 UTC
+
+Interface                      IP-Address      Status          Protocol Vrf-Name
+Loopback0                      1.1.1.1         Up              Up       default 
+MgmtEth0/RP0/CPU0/0            10.10.20.101    Up              Up       default 
+GigabitEthernet0/0/0/0         10.1.2.1        Up              Up       default 
+GigabitEthernet0/0/0/1         10.1.3.1        Up              Up       default 
+
+--- show ip route summary ---
+
+Tue Apr 21 12:21:40.307 UTC
+Route Source                     Routes     Backup     Deleted     Memory(bytes)
+connected                        3          1          0           800          
+local                            4          0          0           800          
+application fib_mgr              0          0          0           0            
+ospf 1                           3          0          0           640          
+dagr                             0          0          0           0            
+bgp 1                            0          0          0           0            
+static                           1          0          0           200          
+Total                            11         1          0           2440         
+
+
+===== Health Check @ 2026-04-21 12:22:10 =====
+
+--- show version brief ---
+
+Tue Apr 21 12:22:11.274 UTC
+Cisco IOS XR Software, Version 25.3.1 LNT
+Copyright (c) 2013-2025 by Cisco Systems, Inc.
+
+Build Information:
+ Built By     : cisco
+ Built On     : Wed Sep 10 14:59:44 UTC 2025
+ Build Host   : iox-lnx-034
+ Workspace    : /auto/srcarchive12/prod/25.3.1/xrd-control-plane/ws/
+ Version      : 25.3.1
+ Label        : 25.3.1
+
+cisco XRd Control Plane
+cisco XRd-CP-C-01 processor with 24GB of memory
+xr-router-01 uptime is 5 hours, 25 minutes
+XRd Control Plane Container
+
+
+--- show platform ---
+
+Tue Apr 21 12:22:12.206 UTC
+Node              Type                     State                    Config state
+--------------------------------------------------------------------------------
+0/RP0/CPU0        XRd-CP-C-01(Active)      IOS XR RUN               NSHUT
+
+--- show processes cpu | inc CPU ---
+
+Tue Apr 21 12:22:13.137 UTC
+
+--- show memory summary ---
+
+Tue Apr 21 12:22:14.033 UTC
+
+node:      node0_RP0_CPU0
+------------------------------------------------------------------
+
+ Physical Memory: 24027M total (15837M available)
+ Application Memory : 24027M (15837M available)
+ Image: 4M (bootram: 0M)
+ Reserved: 0M, IOMem: 0M, flashfsys: 0M
+ Total shared window: 445.162M
+ Shared memory: 12013M total (11211M available)
+
+
+--- show interfaces brief ---
+
+Tue Apr 21 12:22:15.196 UTC
+
+               Intf       Intf        LineP              Encap  MTU        BW
+               Name       State       State               Type (byte)    (Kbps)
+--------------------------------------------------------------------------------
+                Lo0          up          up           Loopback  1500          0
+                Nu0          up          up               Null  1500          0
+     Mg0/RP0/CPU0/0          up          up               ARPA  1514    1000000
+          Gi0/0/0/0          up          up               ARPA  1514    1000000
+          Gi0/0/0/1          up          up               ARPA  1514    1000000
+
+
+--- show ip interface brief ---
+
+Tue Apr 21 12:22:16.124 UTC
+
+Interface                      IP-Address      Status          Protocol Vrf-Name
+Loopback0                      1.1.1.1         Up              Up       default 
+MgmtEth0/RP0/CPU0/0            10.10.20.101    Up              Up       default 
+GigabitEthernet0/0/0/0         10.1.2.1        Up              Up       default 
+GigabitEthernet0/0/0/1         10.1.3.1        Up              Up       default 
+
+--- show ip route summary ---
+
+Tue Apr 21 12:22:17.066 UTC
+Route Source                     Routes     Backup     Deleted     Memory(bytes)
+connected                        3          1          0           800          
+local                            4          0          0           800          
+application fib_mgr              0          0          0           0            
+ospf 1                           3          0          0           640          
+dagr                             0          0          0           0            
+bgp 1                            0          0          0           0            
+static                           1          0          0           200          
+Total                            11         1          0           2440         
+
+
+===== Health Check @ 2026-04-21 12:22:47 =====
+
+--- show version brief ---
+
+Tue Apr 21 12:22:48.002 UTC
+Cisco IOS XR Software, Version 25.3.1 LNT
+Copyright (c) 2013-2025 by Cisco Systems, Inc.
+
+Build Information:
+ Built By     : cisco
+ Built On     : Wed Sep 10 14:59:44 UTC 2025
+ Build Host   : iox-lnx-034
+ Workspace    : /auto/srcarchive12/prod/25.3.1/xrd-control-plane/ws/
+ Version      : 25.3.1
+ Label        : 25.3.1
+
+cisco XRd Control Plane
+cisco XRd-CP-C-01 processor with 24GB of memory
+xr-router-01 uptime is 5 hours, 26 minutes
+XRd Control Plane Container
+
+
+--- show platform ---
+
+Tue Apr 21 12:22:48.954 UTC
+Node              Type                     State                    Config state
+--------------------------------------------------------------------------------
+0/RP0/CPU0        XRd-CP-C-01(Active)      IOS XR RUN               NSHUT
+
+--- show processes cpu | inc CPU ---
+
+Tue Apr 21 12:22:49.871 UTC
+
+--- show memory summary ---
+
+Tue Apr 21 12:22:50.793 UTC
+
+node:      node0_RP0_CPU0
+------------------------------------------------------------------
+
+ Physical Memory: 24027M total (15835M available)
+ Application Memory : 24027M (15835M available)
+ Image: 4M (bootram: 0M)
+ Reserved: 0M, IOMem: 0M, flashfsys: 0M
+ Total shared window: 445.162M
+ Shared memory: 12013M total (11211M available)
+
+
+--- show interfaces brief ---
+
+Tue Apr 21 12:22:51.950 UTC
+
+               Intf       Intf        LineP              Encap  MTU        BW
+               Name       State       State               Type (byte)    (Kbps)
+--------------------------------------------------------------------------------
+                Lo0          up          up           Loopback  1500          0
+                Nu0          up          up               Null  1500          0
+     Mg0/RP0/CPU0/0          up          up               ARPA  1514    1000000
+          Gi0/0/0/0          up          up               ARPA  1514    1000000
+          Gi0/0/0/1          up          up               ARPA  1514    1000000
+
+
+--- show ip interface brief ---
+
+Tue Apr 21 12:22:52.885 UTC
+
+Interface                      IP-Address      Status          Protocol Vrf-Name
+Loopback0                      1.1.1.1         Up              Up       default 
+MgmtEth0/RP0/CPU0/0            10.10.20.101    Up              Up       default 
+GigabitEthernet0/0/0/0         10.1.2.1        Up              Up       default 
+GigabitEthernet0/0/0/1         10.1.3.1        Up              Up       default 
+
+--- show ip route summary ---
+
+Tue Apr 21 12:22:53.833 UTC
+Route Source                     Routes     Backup     Deleted     Memory(bytes)
+connected                        3          1          0           800          
+local                            4          0          0           800          
+application fib_mgr              0          0          0           0            
+ospf 1                           3          0          0           640          
+dagr                             0          0          0           0            
+bgp 1                            0          0          0           0            
+static                           1          0          0           200          
+Total                            11         1          0           2440         
+
+
+===== Health Check @ 2026-04-21 12:23:24 =====
+
+--- show version brief ---
+
+Tue Apr 21 12:23:24.868 UTC
+Cisco IOS XR Software, Version 25.3.1 LNT
+Copyright (c) 2013-2025 by Cisco Systems, Inc.
+
+Build Information:
+ Built By     : cisco
+ Built On     : Wed Sep 10 14:59:44 UTC 2025
+ Build Host   : iox-lnx-034
+ Workspace    : /auto/srcarchive12/prod/25.3.1/xrd-control-plane/ws/
+ Version      : 25.3.1
+ Label        : 25.3.1
+
+cisco XRd Control Plane
+cisco XRd-CP-C-01 processor with 24GB of memory
+xr-router-01 uptime is 5 hours, 26 minutes
+XRd Control Plane Container
+
+
+--- show platform ---
+
+Tue Apr 21 12:23:25.823 UTC
+Node              Type                     State                    Config state
+--------------------------------------------------------------------------------
+0/RP0/CPU0        XRd-CP-C-01(Active)      IOS XR RUN               NSHUT
+
+--- show processes cpu | inc CPU ---
+
+Tue Apr 21 12:23:26.745 UTC
+
+--- show memory summary ---
+
+Tue Apr 21 12:23:27.730 UTC
+
+node:      node0_RP0_CPU0
+------------------------------------------------------------------
+
+ Physical Memory: 24027M total (15837M available)
+ Application Memory : 24027M (15837M available)
+ Image: 4M (bootram: 0M)
+ Reserved: 0M, IOMem: 0M, flashfsys: 0M
+ Total shared window: 445.162M
+ Shared memory: 12013M total (11211M available)
+
+
+--- show interfaces brief ---
+
+Tue Apr 21 12:23:28.943 UTC
+
+               Intf       Intf        LineP              Encap  MTU        BW
+               Name       State       State               Type (byte)    (Kbps)
+--------------------------------------------------------------------------------
+                Lo0          up          up           Loopback  1500          0
+                Nu0          up          up               Null  1500          0
+     Mg0/RP0/CPU0/0          up          up               ARPA  1514    1000000
+          Gi0/0/0/0          up          up               ARPA  1514    1000000
+          Gi0/0/0/1          up          up               ARPA  1514    1000000
+
+
+--- show ip interface brief ---
+
+Tue Apr 21 12:23:29.844 UTC
+
+Interface                      IP-Address      Status          Protocol Vrf-Name
+Loopback0                      1.1.1.1         Up              Up       default 
+MgmtEth0/RP0/CPU0/0            10.10.20.101    Up              Up       default 
+GigabitEthernet0/0/0/0         10.1.2.1        Up              Up       default 
+GigabitEthernet0/0/0/1         10.1.3.1        Up              Up       default 
+
+--- show ip route summary ---
+
+Tue Apr 21 12:23:30.790 UTC
+Route Source                     Routes     Backup     Deleted     Memory(bytes)
+connected                        3          1          0           800          
+local                            4          0          0           800          
+application fib_mgr              0          0          0           0            
+ospf 1                           3          0          0           640          
+dagr                             0          0          0           0            
+bgp 1                            0          0          0           0            
+static                           1          0          0           200          
+Total                            11         1          0           2440         
+
+
+===== Health Check @ 2026-04-21 12:24:01 =====
+
+--- show version brief ---
+
+Tue Apr 21 12:24:01.939 UTC
+Cisco IOS XR Software, Version 25.3.1 LNT
+Copyright (c) 2013-2025 by Cisco Systems, Inc.
+
+Build Information:
+ Built By     : cisco
+ Built On     : Wed Sep 10 14:59:44 UTC 2025
+ Build Host   : iox-lnx-034
+ Workspace    : /auto/srcarchive12/prod/25.3.1/xrd-control-plane/ws/
+ Version      : 25.3.1
+ Label        : 25.3.1
+
+cisco XRd Control Plane
+cisco XRd-CP-C-01 processor with 24GB of memory
+xr-router-01 uptime is 5 hours, 27 minutes
+XRd Control Plane Container
+
+
+--- show platform ---
+
+Tue Apr 21 12:24:02.810 UTC
+Node              Type                     State                    Config state
+--------------------------------------------------------------------------------
+0/RP0/CPU0        XRd-CP-C-01(Active)      IOS XR RUN               NSHUT
+
+--- show processes cpu | inc CPU ---
+
+Tue Apr 21 12:24:03.757 UTC
+
+--- show memory summary ---
+
+Tue Apr 21 12:24:05.100 UTC
+
+node:      node0_RP0_CPU0
+------------------------------------------------------------------
+
+ Physical Memory: 24027M total (15835M available)
+ Application Memory : 24027M (15835M available)
+ Image: 4M (bootram: 0M)
+ Reserved: 0M, IOMem: 0M, flashfsys: 0M
+ Total shared window: 445.162M
+ Shared memory: 12013M total (11211M available)
+
+
+--- show interfaces brief ---
+
+Tue Apr 21 12:24:06.415 UTC
+
+               Intf       Intf        LineP              Encap  MTU        BW
+               Name       State       State               Type (byte)    (Kbps)
+--------------------------------------------------------------------------------
+                Lo0          up          up           Loopback  1500          0
+                Nu0          up          up               Null  1500          0
+     Mg0/RP0/CPU0/0          up          up               ARPA  1514    1000000
+          Gi0/0/0/0          up          up               ARPA  1514    1000000
+          Gi0/0/0/1          up          up               ARPA  1514    1000000
+
+
+--- show ip interface brief ---
+
+Tue Apr 21 12:24:07.326 UTC
+
+Interface                      IP-Address      Status          Protocol Vrf-Name
+Loopback0                      1.1.1.1         Up              Up       default 
+MgmtEth0/RP0/CPU0/0            10.10.20.101    Up              Up       default 
+GigabitEthernet0/0/0/0         10.1.2.1        Up              Up       default 
+GigabitEthernet0/0/0/1         10.1.3.1        Up              Up       default 
+
+--- show ip route summary ---
+
+Tue Apr 21 12:24:08.713 UTC
+Route Source                     Routes     Backup     Deleted     Memory(bytes)
+connected                        3          1          0           800          
+local                            4          0          0           800          
+application fib_mgr              0          0          0           0            
+ospf 1                           3          0          0           640          
+dagr                             0          0          0           0            
+bgp 1                            0          0          0           0            
+static                           1          0          0           200          
+Total                            11         1          0           2440         
+
+
+===== Health Check @ 2026-04-21 12:24:39 =====
+
+--- show version brief ---
+
+Tue Apr 21 12:24:39.700 UTC
+Cisco IOS XR Software, Version 25.3.1 LNT
+Copyright (c) 2013-2025 by Cisco Systems, Inc.
+
+Build Information:
+ Built By     : cisco
+ Built On     : Wed Sep 10 14:59:44 UTC 2025
+ Build Host   : iox-lnx-034
+ Workspace    : /auto/srcarchive12/prod/25.3.1/xrd-control-plane/ws/
+ Version      : 25.3.1
+ Label        : 25.3.1
+
+cisco XRd Control Plane
+cisco XRd-CP-C-01 processor with 24GB of memory
+xr-router-01 uptime is 5 hours, 28 minutes
+XRd Control Plane Container
+
+
+--- show platform ---
+
+Tue Apr 21 12:24:41.895 UTC
+Node              Type                     State                    Config state
+--------------------------------------------------------------------------------
+0/RP0/CPU0        XRd-CP-C-01(Active)      IOS XR RUN               NSHUT
+
+--- show processes cpu | inc CPU ---
+
+Tue Apr 21 12:24:42.812 UTC
+
+--- show memory summary ---
+
+Tue Apr 21 12:24:43.731 UTC
+
+node:      node0_RP0_CPU0
+------------------------------------------------------------------
+
+ Physical Memory: 24027M total (15833M available)
+ Application Memory : 24027M (15833M available)
+ Image: 4M (bootram: 0M)
+ Reserved: 0M, IOMem: 0M, flashfsys: 0M
+ Total shared window: 445.162M
+ Shared memory: 12013M total (11211M available)
+
+
+--- show interfaces brief ---
+
+Tue Apr 21 12:24:45.587 UTC
+
+               Intf       Intf        LineP              Encap  MTU        BW
+               Name       State       State               Type (byte)    (Kbps)
+--------------------------------------------------------------------------------
+                Lo0          up          up           Loopback  1500          0
+                Nu0          up          up               Null  1500          0
+     Mg0/RP0/CPU0/0          up          up               ARPA  1514    1000000
+          Gi0/0/0/0          up          up               ARPA  1514    1000000
+          Gi0/0/0/1          up          up               ARPA  1514    1000000
+
+
+--- show ip interface brief ---
+
+Tue Apr 21 12:24:46.593 UTC
+
+Interface                      IP-Address      Status          Protocol Vrf-Name
+Loopback0                      1.1.1.1         Up              Up       default 
+MgmtEth0/RP0/CPU0/0            10.10.20.101    Up              Up       default 
+GigabitEthernet0/0/0/0         10.1.2.1        Up              Up       default 
+GigabitEthernet0/0/0/1         10.1.3.1        Up              Up       default 
+
+--- show ip route summary ---
+
+Tue Apr 21 12:24:47.528 UTC
+Route Source                     Routes     Backup     Deleted     Memory(bytes)
+connected                        3          1          0           800          
+local                            4          0          0           800          
+application fib_mgr              0          0          0           0            
+ospf 1                           3          0          0           640          
+dagr                             0          0          0           0            
+bgp 1                            0          0          0           0            
+static                           1          0          0           200          
+Total                            11         1          0           2440         
+
+
